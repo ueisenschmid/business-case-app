@@ -24,3 +24,4 @@ Der teilbare Link steht direkt danach zur Verfügung (`<projekt>.vercel.app`).
 
 Alle Berechnungen liegen in `src/calc/engine.ts` und sind gegen die Excel-Referenz validiert
 (`src/calc/engine.test.ts`) — Payback ≈ 2,08 J, ROI Y5 ≈ 59 % bei den Defaultwerten.
+# business-case-app
