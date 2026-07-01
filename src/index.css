@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased m-0;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: left;
+  border: 0;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-5;
+}
+
+.label {
+  @apply text-xs font-medium text-slate-500 uppercase tracking-wide;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500;
+}
+
+.btn-primary {
+  @apply bg-brand-600 text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-brand-700 transition;
+}
+
+.btn-secondary {
+  @apply bg-white border border-slate-300 text-slate-700 text-sm font-medium px-4 py-2 rounded-lg hover:bg-slate-50 transition;
+}
+
+.tab {
+  @apply px-4 py-2 text-sm font-medium rounded-lg cursor-pointer transition;
+}
+.tab-active {
+  @apply bg-brand-600 text-white;
+}
+.tab-inactive {
+  @apply text-slate-600 hover:bg-slate-100;
+}
